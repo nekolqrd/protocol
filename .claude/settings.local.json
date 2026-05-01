@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm init *)",
+      "Bash(npm install *)",
+      "Bash(node server.js)",
+      "Bash(curl -s http://localhost:3000/api/servers)",
+      "Bash(kill %1)",
+      "Bash(node -e \"require\\('dotenv'\\).config\\(\\); console.log\\(process.env.IP_1\\)\")",
+      "Bash(node -e ' *)",
+      "Bash(curl -s \"https://api.battlemetrics.com/servers?filter\\\\[game\\\\]=squad&filter\\\\[search\\\\]=185.207.214.49&page\\\\[size\\\\]=10\")",
+      "Bash(node -e \"let d='';process.stdin.on\\('data',c=>d+=c\\).on\\('end',\\(\\)=>{const j=JSON.parse\\(d\\);j.data?.forEach\\(s=>{const a=s.attributes;console.log\\(a.ip+':'+a.port, a.portQuery, a.status, a.players+'/'+a.maxPlayers, a.name?.substring\\(0,40\\)\\)}\\)}\\)\")",
+      "Bash(node -e \"let d='';process.stdin.on\\('data',c=>d+=c\\).on\\('end',\\(\\)=>{JSON.parse\\(d\\).forEach\\(s=>console.log\\(s.id, s.label, s.mode, s.status, s.players+'/'+s.maxPlayers, s.ip\\)\\)}\\)\")",
+      "Bash(node -e \"let d='';process.stdin.on\\('data',c=>d+=c\\).on\\('end',\\(\\)=>{const j=JSON.parse\\(d\\);console.log\\(JSON.stringify\\(j[0]\\)\\)}\\)\")",
+      "Bash(node -e \"let d='';process.stdin.on\\('data',c=>d+=c\\).on\\('end',\\(\\)=>{const j=JSON.parse\\(d\\);j.forEach\\(s=>console.log\\(s.id, s.ip\\)\\)}\\)\")",
+      "Bash(node -e \"let d='';process.stdin.on\\('data',c=>d+=c\\).on\\('end',\\(\\)=>{const j=JSON.parse\\(d\\);j.forEach\\(s=>console.log\\(s.id, s.ip, s.status, s.players+'/'+s.maxPlayers\\)\\)}\\)\")",
+      "Bash(curl -s \"http://localhost:3000/api/servers\")",
+      "Bash(kill %1 %2)",
+      "Bash(node /tmp/server_debug.js)",
+      "Bash(node server_debug.js)",
+      "Bash(rm -f server_debug.js)",
+      "Bash(node server_debug2.js)",
+      "Read(//tmp/**)"
+    ]
+  }
+}
